@@ -38,6 +38,10 @@ repositories {
         url = "https://maven.wispforest.io/releases/"
     }
     maven {
+        name 'Xander Maven'
+        url 'https://maven.isxander.dev/releases'
+    }
+    maven {
         name = "Datasync"
         url = "https://maven.uuid.gg/releases"
     }
@@ -50,10 +54,6 @@ repositories {
         content {
             includeGroup "maven.modrinth"
         }
-    }
-    maven {
-        name 'Xander Maven'
-        url 'https://maven.isxander.dev/releases'
     }
     maven {
         name = "sonatype-oss-snapshots1"

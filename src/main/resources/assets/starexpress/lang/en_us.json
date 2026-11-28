@@ -30,7 +30,7 @@
   "death_reason.starexpress.tape_removed_low_mood": "coercing \"assistance\".",
   "tip.starexpress.muzzler.silenced": "Muzzled",
 
-  "announcement.modifier.allergic": "Allergic!",
+  "announcement.modifier.starexpress.allergic": "Allergic!",
   "hud.allergic.hint": "Allergic",
   "death_reason.starexpress.allergies": "mysterious allergies.",
   "hud.allergic.effect.instinct": "My eyesight feels sharper.",
